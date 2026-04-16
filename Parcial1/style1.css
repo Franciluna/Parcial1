@@ -1,0 +1,74 @@
+body{
+    font-family: Arial;
+    background-color: hsl(0, 0%, 90%);
+}
+
+.contenedor{
+    width: 700px;
+    margin: 30px auto;
+    border: 2px solid hsl(0, 0%, 60%);
+    background: white;
+}
+
+.barra-superior{
+    background: linear-gradient(hsl(0, 0%, 0%),lch(21.25% 0 296.81));
+    color: white;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.titulo{
+    background: linear-gradient(hwb(207 30% 29%),hsl(208, 61%, 30%));
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.formulario{
+    padding: 20px;
+}
+
+.fila{
+    margin-bottom: 15px;
+}
+
+p{
+    display: inline-block;
+    width: 180px;
+    font-weight: bold;
+    color: hsl(0, 0%, 27%);
+}
+
+input{
+    width: 200px;
+    padding: 5px;
+    border: 1px solid hwb(0 53% 47%);
+}
+
+textarea{
+    width: 400px;
+    height: 80px;
+    padding: 5px;
+    border: 1px solid hsl(0, 0%, 53%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.botones{
+    text-align: right;
+    margin-top: 20px;
+}
+
+.btn{
+    background: linear-gradient(hsl(201, 52%, 36%),hsl(202, 74%, 21%));
+    color: white;
+    border: 1px solid hsl(0, 0%, 0%);
+    padding: 8px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: linear-gradient(hwb(200 24% 31%),hsl(201, 71%, 30%));
+}

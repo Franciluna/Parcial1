@@ -1,0 +1,21 @@
+ h1{
+            color:rgb(143, 38, 38);
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-align: center;
+        }
+        h2{
+            color:rgba(30, 41, 160, 0.581);
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-align: center;
+        }   
+        h3{
+            color:rgba(165, 42, 42, 0.679);
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-align: center;
+        }
+        
+             a{
+                    color:rgb(9, 9, 9);
+                    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    text-align: center;
+                                }
